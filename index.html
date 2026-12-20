@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brainrot RNG Simulator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <div class="brand">
+        <div class="logo">🧠</div>
+        <div>
+            BRAINROT <span>RNG</span>
+            <div class="brand-subtitle">SPIN SIMULATOR</div>
+        </div>
+    </div>
+    <div class="tag">● LOCAL DEMO</div>
+</header>
+
+<main>
+    <section class="intro">
+        <h1>Spin your luck.</h1>
+        <p>Choose a machine, spin the wheel, and see what you get.</p>
+    </section>
+
+    <nav class="tabs">
+        <button class="tab active" data-group="christmas">
+            🎄 Christmas Spin
+        </button>
+        <button class="tab" data-group="admin">
+            ⚡ Admin Machine
+        </button>
+        <button class="tab" data-group="boxrot">
+            📦 BoxRot
+        </button>
+    </nav>
+
+    <div class="subnav" id="subnav"></div>
+
+    <section class="layout">
+
+        <div class="panel">
+            <h2 id="machineTitle">🎄 CHRISTMAS SPIN</h2>
+
+            <div class="wheel-area">
+                <div class="wheel-wrap">
+                    <div class="pointer"></div>
+                    <canvas id="wheel" width="900" height="900"></canvas>
+                    <div class="hub">SPIN</div>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button class="spin" id="spinBtn">SPIN</button>
+                <button class="secondary" id="resetBtn">RESET</button>
+            </div>
+
+            <p class="note">
+                抽選は表示されている確率に基づいて行われます。
+            </p>
+        </div>
+
+        <aside class="panel">
+            <h2>YOUR RESULT</h2>
+
+            <div class="result" id="result">
+                <span class="small">WAITING FOR SPIN</span>
+                <strong>Ready?</strong>
+                <span class="rarity">GOOD LUCK</span>
+            </div>
+
+            <h2>
+                DROP RATES
+                <span id="rateCount"></span>
+            </h2>
+
+            <div class="odds" id="odds"></div>
+
+            <div class="history">
+                <h2>RECENT SPINS</h2>
+                <div class="history-list" id="history">
+                    <span class="empty-history">No spins yet.</span>
+                </div>
+            </div>
+        </aside>
+
+    </section>
+</main>
+
+<footer>
+    Fan-made simulation concept. Not affiliated with the original game.
+    Progress is not saved in this demo.
+</footer>
+
+</body>
+</html>
